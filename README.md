@@ -9,7 +9,7 @@ This repo is my learning notebook: exercises, experiments and notes from each ph
  
 | Phase | Topic | Status |
 | --- | --- | --- |
-| 1 | Foundations: Python, FastAPI, first LLM calls | 🟡 in progress |
+| 1 | Foundations: Python, FastAPI, first LLM calls | ✅ done |
 | 2 | Tool use, MCP and integrating LLMs with APIs | ⚪ planned |
 | 3 | RAG and vector databases | ⚪ planned |
 | 4 | Agents and evaluation | ⚪ planned |
